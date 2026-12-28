@@ -38,6 +38,5 @@ LocalPreferences.toml
 *.png
 *.ipynb
 !docs/CaMKII_kinetics.png
-
-# MyST build outputs
 _build/
+tmp/
